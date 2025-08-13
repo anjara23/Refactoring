@@ -1,0 +1,1 @@
+Question 9: i on déplace toString() dans les sous-classes Homme et Femme au lieu de la laisser dans Humain, chaque sous-classe doit avoir sa propre implémentation. Cela peut être utile si on veut un affichage différent selon le type (Homme ou Femme), mais dans notre cas, le code est identique, donc le mettre dans Humain évite la duplication.
