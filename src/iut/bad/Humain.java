@@ -29,5 +29,9 @@ public class Humain implements Consommation{
     }
 
 
+    public void ami(Humain h) {
+        System.out.println(this.nom + " est ami avec " + h.nom);
+    }
+
 
 }
