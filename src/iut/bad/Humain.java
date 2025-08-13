@@ -11,8 +11,14 @@ public class Humain {
         this.age = age;
     }
 
-    public void details() {
-        System.out.println(nom + " " + prenom + " (" + age + ")");
+    @Override
+    public String toString() {
+        return nom + " " + prenom + " (" + age + ")";
     }
+
+    public void details() {
+        System.out.println(toString());
+    }
+
 
 }
