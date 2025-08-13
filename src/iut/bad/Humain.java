@@ -10,4 +10,9 @@ public class Humain {
         this.prenom = prenom;
         this.age = age;
     }
+
+    public void details() {
+        System.out.println(nom + " " + prenom + " (" + age + ")");
+    }
+
 }
